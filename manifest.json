@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "GitCommandHelper",
+  "version": "1.0",
+  "description": "Quickly look up and copy common Git commands.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "Git16.png",
+      "48": "Git48.png",
+      "128": "Git128.png"
+    }
+  },
+  "icons": {
+    "16": "Git16.png",
+    "48": "Git48.png",
+    "128": "Git128.png"
+  },
+  "permissions": ["clipboardWrite"]
+}
